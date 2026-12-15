@@ -1,0 +1,26 @@
+{
+  "name": "dorydb",
+  "version": "0.0.1",
+  "description": "An event store for the browser, built on IndexedDB. Early development; not ready to use yet.",
+  "keywords": [
+    "event-store",
+    "event-sourcing",
+    "dcb",
+    "dynamic-consistency-boundaries",
+    "indexeddb",
+    "browser",
+    "database"
+  ],
+  "homepage": "https://dorydb.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dorydb/dorydb.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dorydb/dorydb/issues"
+  },
+  "license": "Apache-2.0",
+  "author": "Moritz E. Beber",
+  "type": "module",
+  "files": []
+}

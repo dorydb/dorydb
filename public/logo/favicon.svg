@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="97 137.5 1035 1035">
+  <title>DoryDB</title>
+  <defs>
+    <clipPath id="eye"><circle cx="957" cy="637" r="51"/></clipPath>
+    <clipPath id="below-lid"><path d="M886,630 Q957,586 1028,630 L1028,700 L886,700 Z"/></clipPath>
+  </defs>
+  <rect width="1254" height="1254" fill="#D8F4FA"/>
+
+  <!-- tail -->
+  <path fill="#FDC733" d="M232,668 C190,628 128,590 124,505 Q123,474 152,474 C250,478 325,548 325,668 C325,790 250,856 152,858 Q122,858 122,828 C126,746 190,708 232,668 Z"/>
+
+  <!-- cylinder body: bottom stripe, navy stripe, top stripe, lid -->
+  <path fill="#1B5FE8" d="M345,687 L836,687 L836,797 A245.5,80 0 0 1 345,797 Z"/>
+  <path fill="#111D3B" d="M345,591 L836,591 L836,687 A245.5,80 0 0 1 345,687 Z"/>
+  <path fill="#1953CB" d="M345,516 L836,516 L836,591 A245.5,80 0 0 1 345,591 Z"/>
+  <ellipse fill="#1B5FE8" cx="590.5" cy="516" rx="245.5" ry="84"/>
+
+  <!-- head -->
+  <path fill="#1B5FE8" d="M859,503 C965,503 1045,575 1090,655 C1045,735 965,807 859,807 Z"/>
+
+  <!-- eye: white, pupil rolled up under a drooping lid -->
+  <g clip-path="url(#eye)">
+    <rect x="900" y="580" width="120" height="120" fill="#FFFFFF"/>
+    <circle cx="962" cy="614" r="22" fill="#111D3B" clip-path="url(#below-lid)"/>
+    <path fill="#1B5FE8" d="M886,630 Q957,586 1028,630 L1028,570 L886,570 Z"/>
+  </g>
+  <path d="M897,623 Q957,588 1017,623" fill="none" stroke="#111D3B" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- puckered lips, open -->
+  <ellipse cx="1080" cy="664" rx="27" ry="35" fill="#1A4FC0"/>
+  <ellipse cx="1083" cy="664" rx="15" ry="19" fill="#111D3B"/>
+</svg>

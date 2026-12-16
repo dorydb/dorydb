@@ -22,5 +22,13 @@
   "license": "Apache-2.0",
   "author": "Moritz E. Beber",
   "type": "module",
-  "files": []
+  "files": [],
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
 }

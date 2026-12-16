@@ -1,6 +1,8 @@
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
 
+const siteUrl = 'https://dorydb.dev'
+
 export default defineConfig({
   title: 'DoryDB',
   description: 'An event store for the browser, built on IndexedDB.',
@@ -11,7 +13,24 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/logo/favicon.svg', type: 'image/svg+xml' }],
     ['link', { rel: 'icon', href: '/logo/favicon.ico', sizes: '48x48' }],
     ['link', { rel: 'apple-touch-icon', href: '/logo/apple-touch-icon.png' }],
+    // Link previews in messengers and social media. Crawlers need absolute URLs.
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'DoryDB' }],
+    ['meta', { property: 'og:image', content: `${siteUrl}/og-image.png` }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { property: 'og:image:alt', content: 'DoryDB logo, a forgetful fish whose body is a database cylinder' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
   ],
+  // Gives every page a preview with its own title, description, and URL.
+  transformHead({ pageData, title, description }) {
+    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    return [
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: `${siteUrl}/${path}` }],
+    ]
+  },
   vite: {
     // Serve the repository's public/ folder, which the README also uses for the logo.
     publicDir: fileURLToPath(new URL('../../public', import.meta.url)),

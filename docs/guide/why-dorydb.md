@@ -1,3 +1,7 @@
+---
+description: DoryDB keeps an event log in IndexedDB, implements Dynamic Consistency Boundaries, and expects the browser to forget.
+---
+
 # Why DoryDB?
 
 DoryDB stores your application's history as an append-only log of events in the browser's IndexedDB. Instead of overwriting state, you record what happened and rebuild state by replaying the log, the way event sourcing works on the server.
